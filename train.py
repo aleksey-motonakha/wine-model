@@ -80,7 +80,7 @@ with mlflow.start_run():
     mlflow.sklearn.log_model(
         model,
         artifact_path="model",
-        registered_model_name="churn-prediction-model",
+        #registered_model_name="churn-prediction-model",
     )
 
     # Print results
